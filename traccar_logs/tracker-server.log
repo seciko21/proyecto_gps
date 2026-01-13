@@ -1,0 +1,515 @@
+2026-01-10 12:00:33  INFO: Operating system name: Linux version: 5.14.0-570.55.1.el9_6.x86_64 architecture: amd64
+2026-01-10 12:00:33  INFO: Java runtime name: OpenJDK 64-Bit Server VM vendor: Eclipse Adoptium version: 21.0.9+10-LTS
+2026-01-10 12:00:33  INFO: Memory limit heap: 7816mb non-heap: 0mb
+2026-01-10 12:00:33  INFO: Character encoding: UTF-8
+2026-01-10 12:00:33  INFO: Version: 6.11.1
+2026-01-10 12:00:33  INFO: Starting server...
+2026-01-10 12:00:33  INFO: HikariPool-1 - Starting...
+2026-01-10 12:00:34  INFO: HikariPool-1 - Added connection conn0: url=jdbc:h2:./data/database user=SA
+2026-01-10 12:00:34  INFO: HikariPool-1 - Start completed.
+2026-01-10 12:00:34  INFO: Set default schema name to PUBLIC
+2026-01-10 12:00:34  INFO: Creating snapshot
+2026-01-10 12:00:34  INFO: Successfully acquired change log lock
+2026-01-10 12:00:34  INFO: Creating database changelog table with name: PUBLIC.DATABASECHANGELOG
+2026-01-10 12:00:34  INFO: Clearing database change log checksums for database h2
+2026-01-10 12:00:34  INFO: Successfully released change log lock
+2026-01-10 12:00:34  INFO: Command execution complete
+2026-01-10 12:00:35  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-10 12:00:35  INFO: Successfully acquired change log lock
+2026-01-10 12:00:35  INFO: Using deploymentId: 8046434057
+2026-01-10 12:00:35  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-10 12:00:35  INFO: Table tc_attributes created
+2026-01-10 12:00:35  INFO: Table tc_calendars created
+2026-01-10 12:00:35  INFO: Table tc_commands created
+2026-01-10 12:00:35  INFO: Table tc_device_attribute created
+2026-01-10 12:00:35  INFO: Table tc_device_command created
+2026-01-10 12:00:35  INFO: Table tc_device_driver created
+2026-01-10 12:00:35  INFO: Table tc_device_geofence created
+2026-01-10 12:00:35  INFO: Table tc_device_maintenance created
+2026-01-10 12:00:35  INFO: Table tc_device_notification created
+2026-01-10 12:00:35  INFO: Table tc_devices created
+2026-01-10 12:00:35  INFO: Table tc_drivers created
+2026-01-10 12:00:35  INFO: Table tc_events created
+2026-01-10 12:00:35  INFO: Table tc_geofences created
+2026-01-10 12:00:35  INFO: Table tc_group_attribute created
+2026-01-10 12:00:35  INFO: Table tc_group_command created
+2026-01-10 12:00:35  INFO: Table tc_group_driver created
+2026-01-10 12:00:35  INFO: Table tc_group_geofence created
+2026-01-10 12:00:35  INFO: Table tc_group_maintenance created
+2026-01-10 12:00:35  INFO: Table tc_group_notification created
+2026-01-10 12:00:35  INFO: Table tc_groups created
+2026-01-10 12:00:35  INFO: Table tc_maintenances created
+2026-01-10 12:00:35  INFO: Table tc_notifications created
+2026-01-10 12:00:35  INFO: Table tc_positions created
+2026-01-10 12:00:35  INFO: Table tc_servers created
+2026-01-10 12:00:35  INFO: Table tc_statistics created
+2026-01-10 12:00:35  INFO: Table tc_user_attribute created
+2026-01-10 12:00:35  INFO: Table tc_user_calendar created
+2026-01-10 12:00:35  INFO: Table tc_user_command created
+2026-01-10 12:00:35  INFO: Table tc_user_device created
+2026-01-10 12:00:35  INFO: Table tc_user_driver created
+2026-01-10 12:00:35  INFO: Table tc_user_geofence created
+2026-01-10 12:00:35  INFO: Table tc_user_group created
+2026-01-10 12:00:35  INFO: Table tc_user_maintenance created
+2026-01-10 12:00:35  INFO: Table tc_user_notification created
+2026-01-10 12:00:35  INFO: Table tc_user_user created
+2026-01-10 12:00:35  INFO: Table tc_users created
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_device_command (commandid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_device_command (deviceid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_device_driver (deviceid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_device_driver (driverid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_device_geofence (deviceid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_device_geofence (geofenceid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_device_maintenance (deviceid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_device_maintenance (maintenanceid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_device_notification (deviceid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_device_notification (notificationid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_devices (groupid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_events (deviceid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_geofences (calendarid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_group_attribute (attributeid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_group_attribute (groupid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_group_command (commandid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_group_command (groupid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_group_driver (driverid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_group_driver (groupid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_group_geofence (geofenceid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_group_geofence (groupid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_group_maintenance (groupid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_group_maintenance (maintenanceid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_group_notification (groupid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_group_notification (notificationid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_notifications (calendarid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_positions (deviceid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_attribute (attributeid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_attribute (userid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_calendar (calendarid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_calendar (userid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_command (commandid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_command (userid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_device_attribute (attributeid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_device_attribute (deviceid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_device (deviceid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_device (userid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_driver (driverid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_driver (userid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_geofence (geofenceid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_geofence (userid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_group (groupid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_group (userid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_maintenance (maintenanceid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_maintenance (userid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_notification (notificationid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_notification (userid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_user (userid)
+2026-01-10 12:00:35  INFO: New row inserted into tc_servers
+2026-01-10 12:00:35  INFO: ChangeSet changelog-4.0-clean::changelog-4.0-clean::author ran successfully in 202ms
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_groups (groupid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_user (manageduserid)
+2026-01-10 12:00:35  INFO: ChangeSet changelog-4.0-clean::changelog-4.0-clean-common::author ran successfully in 4ms
+2026-01-10 12:00:35  INFO: Marking ChangeSet: "changelog-4.1::changelog-4.1-mssql::author" as ran despite precondition failure due to onFail='MARK_RAN': 
+          schema/changelog-master.xml : DBMS Precondition failed: expected mssql, got h2
+
+2026-01-10 12:00:35  INFO: Creating snapshot
+2026-01-10 12:00:35  INFO: Index user_device_user_id created
+2026-01-10 12:00:35  INFO: Index position_deviceid_fixtime created
+2026-01-10 12:00:35  INFO: ChangeSet changelog-4.7::changelog-4.7::author ran successfully in 21ms
+2026-01-10 12:00:35  INFO: Index event_deviceid_servertime created
+2026-01-10 12:00:35  INFO: ChangeSet changelog-4.9::changelog-4.9::author ran successfully in 1ms
+2026-01-10 12:00:35  INFO: Columns protocols(VARCHAR(4096)) added to tc_statistics
+2026-01-10 12:00:35  INFO: ChangeSet changelog-4.10::changelog-4.10::author ran successfully in 10ms
+2026-01-10 12:00:35  INFO: Columns announcement(VARCHAR(4000)) added to tc_servers
+2026-01-10 12:00:35  INFO: ChangeSet changelog-4.11::changelog-4.11::author ran successfully in 4ms
+2026-01-10 12:00:35  INFO: Column tc_events.servertime renamed to eventtime
+2026-01-10 12:00:35  INFO: ChangeSet changelog-4.13::changelog-4.13::author ran successfully in 2ms
+2026-01-10 12:00:35  INFO: Table tc_orders created
+2026-01-10 12:00:35  INFO: Table tc_user_order created
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_order (userid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_user_order (orderid)
+2026-01-10 12:00:35  INFO: Table tc_group_order created
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_group_order (groupid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_group_order (orderid)
+2026-01-10 12:00:35  INFO: Table tc_device_order created
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_device_order (deviceid)
+2026-01-10 12:00:35  INFO: Foreign key constraint added to tc_device_order (orderid)
+2026-01-10 12:00:35  INFO: ChangeSet changelog-4.15::changelog-4.15::author ran successfully in 17ms
+2026-01-10 12:00:35  INFO: Columns disablereports(BOOLEAN) added to tc_servers
+2026-01-10 12:00:35  INFO: Columns disablereports(BOOLEAN) added to tc_users
+2026-01-10 12:00:35  INFO: Column tc_orders.toAddress renamed to toaddresstmp
+2026-01-10 12:00:35  INFO: Column tc_orders.fromAddress renamed to fromaddresstmp
+2026-01-10 12:00:35  INFO: Column tc_orders.toaddresstmp renamed to toaddress
+2026-01-10 12:00:35  INFO: Column tc_orders.fromaddresstmp renamed to fromaddress
+2026-01-10 12:00:35  INFO: ChangeSet changelog-5.0::changelog-5.0::author ran successfully in 20ms
+2026-01-10 12:00:36  INFO: Index idx_drivers_uniqueid created
+2026-01-10 12:00:36  INFO: Index idx_devices_uniqueid created
+2026-01-10 12:00:36  INFO: Index idx_users_email created
+2026-01-10 12:00:36  INFO: Index idx_users_login created
+2026-01-10 12:00:36  INFO: Index idx_users_token created
+2026-01-10 12:00:36  INFO: Columns overlayurl(VARCHAR(512)) added to tc_servers
+2026-01-10 12:00:36  INFO: ChangeSet changelog-5.1::changelog-5.1::author ran successfully in 14ms
+2026-01-10 12:00:36  INFO: Columns status(CHAR(8)) added to tc_devices
+2026-01-10 12:00:36  INFO: Columns geofenceids(VARCHAR(128)) added to tc_devices
+2026-01-10 12:00:36  INFO: ChangeSet changelog-5.2::changelog-5.2::author ran successfully in 23ms
+2026-01-10 12:00:36  INFO: Columns fixedemail(BOOLEAN) added to tc_servers
+2026-01-10 12:00:36  INFO: Columns fixedemail(BOOLEAN) added to tc_users
+2026-01-10 12:00:36  INFO: Columns expirationtime(TIMESTAMP) added to tc_devices
+2026-01-10 12:00:36  INFO: Table tc_keystore created
+2026-01-10 12:00:36  INFO: Index idx_users_token dropped from table tc_users
+2026-01-10 12:00:36  INFO: Column tc_users.token dropped
+2026-01-10 12:00:36  INFO: ChangeSet changelog-5.3::changelog-5.3::author ran successfully in 24ms
+2026-01-10 12:00:36  INFO: Columns motionstate(BOOLEAN),motiontime(TIMESTAMP),motiondistance(DOUBLE),overspeedstate(BOOLEAN),overspeedtime(TIMESTAMP),overspeedgeofenceid(INT) added to tc_devices
+2026-01-10 12:00:36  INFO: Table tc_commands_queue created
+2026-01-10 12:00:36  INFO: Foreign key constraint added to tc_commands_queue (deviceid)
+2026-01-10 12:00:36  INFO: Index idx_commands_queue_deviceid created
+2026-01-10 12:00:36  INFO: ChangeSet changelog-5.4::changelog-5.4::author ran successfully in 62ms
+2026-01-10 12:00:36  INFO: Column tc_commands_queue.description dropped
+2026-01-10 12:00:36  INFO: ChangeSet changelog-5.5::changelog-5.5::author ran successfully in 4ms
+2026-01-10 12:00:36  INFO: Columns motionstreak(BOOLEAN) added to tc_devices
+2026-01-10 12:00:36  INFO: Table tc_reports created
+2026-01-10 12:00:36  INFO: Foreign key constraint added to tc_reports (calendarid)
+2026-01-10 12:00:36  INFO: Table tc_user_report created
+2026-01-10 12:00:36  INFO: Foreign key constraint added to tc_user_report (userid)
+2026-01-10 12:00:36  INFO: Foreign key constraint added to tc_user_report (reportid)
+2026-01-10 12:00:36  INFO: Table tc_group_report created
+2026-01-10 12:00:36  INFO: Foreign key constraint added to tc_group_report (groupid)
+2026-01-10 12:00:36  INFO: Foreign key constraint added to tc_group_report (reportid)
+2026-01-10 12:00:36  INFO: Table tc_device_report created
+2026-01-10 12:00:36  INFO: Foreign key constraint added to tc_device_report (deviceid)
+2026-01-10 12:00:36  INFO: Foreign key constraint added to tc_device_report (reportid)
+2026-01-10 12:00:36  INFO: ChangeSet changelog-5.6::changelog-5.6::author ran successfully in 19ms
+2026-01-10 12:00:36  INFO: Columns commandid(INT) added to tc_notifications
+2026-01-10 12:00:36  INFO: Foreign key constraint added to tc_notifications (commandid)
+2026-01-10 12:00:36  INFO: ChangeSet changelog-5.7::changelog-5.7::author ran successfully in 4ms
+2026-01-10 12:00:36  INFO: Column tc_devices.geofenceids dropped
+2026-01-10 12:00:36  INFO: Columns geofenceids(VARCHAR(128)) added to tc_positions
+2026-01-10 12:00:36  INFO: ChangeSet changelog-5.8::changelog-5.8::author ran successfully in 7ms
+2026-01-10 12:00:36  INFO: Columns calendarid(INT) added to tc_devices
+2026-01-10 12:00:36  INFO: Foreign key constraint added to tc_devices (calendarid)
+2026-01-10 12:00:36  INFO: ChangeSet changelog-5.9::changelog-5.9::author ran successfully in 6ms
+2026-01-10 12:00:36  INFO: Columns totpkey(VARCHAR(64)) added to tc_users
+2026-01-10 12:00:36  INFO: ChangeSet changelog-5.10::changelog-5.10::author ran successfully in 5ms
+2026-01-10 12:00:36  INFO: Columns temporary(BOOLEAN) added to tc_users
+2026-01-10 12:00:36  INFO: ChangeSet changelog-5.11::changelog-5.11::author ran successfully in 6ms
+2026-01-10 12:00:36  INFO: Column tc_servers.twelvehourformat dropped
+2026-01-10 12:00:36  INFO: Column tc_users.twelvehourformat dropped
+2026-01-10 12:00:36  INFO: Columns priority(INT) added to tc_attributes
+2026-01-10 12:00:36  INFO: ChangeSet changelog-6.2::changelog-6.2::author ran successfully in 12ms
+2026-01-10 12:00:36  INFO: Creating snapshot
+2026-01-10 12:00:36  INFO: Marking ChangeSet: "changelog-6.3::changelog-6.3-old::author" as ran despite precondition failure due to onFail='MARK_RAN': 
+          schema/changelog-master.xml : Foreign Key PUBLIC.fk_event_deviceid does not exist
+
+2026-01-10 12:00:36  INFO: Foreign key fk_events_deviceid dropped
+2026-01-10 12:00:36  INFO: Foreign key fk_positions_deviceid dropped
+2026-01-10 12:00:36  INFO: ChangeSet changelog-6.3::changelog-6.3-new::author ran successfully in 8ms
+2026-01-10 12:00:36  INFO: Columns description(VARCHAR(4000)) added to tc_notifications
+2026-01-10 12:00:36  INFO: ChangeSet changelog-6.6::changelog-6.6::author ran successfully in 4ms
+2026-01-10 12:00:36  INFO: Creating snapshot
+2026-01-10 12:00:36  INFO: Table tc_actions created
+2026-01-10 12:00:36  INFO: ChangeSet changelog-6.7.0::changelog-6.7.0::author ran successfully in 20ms
+2026-01-10 12:00:36  INFO: Marking ChangeSet: "changelog-6.8.0::changelog-6.8.0-timescale::author" as ran despite precondition failure due to onFail='MARK_RAN': 
+          schema/changelog-master.xml : DBMS Precondition failed: expected postgresql, got h2
+
+2026-01-10 12:00:36  INFO: Columns motionpositionid(INT) added to tc_devices
+2026-01-10 12:00:36  INFO: ChangeSet changelog-6.9.0::changelog-6.9.0::author ran successfully in 7ms
+2026-01-10 12:00:36  INFO: Marking ChangeSet: "changelog-6.11.0::changelog-6.11.0-timescale::author" as ran despite precondition failure due to onFail='MARK_RAN': 
+          schema/changelog-master.xml : DBMS Precondition failed: expected postgresql, got h2
+
+2026-01-10 12:00:36  INFO: Marking ChangeSet: "changelog-6.11.0::changelog-6.11.0-other::author" as ran despite precondition failure due to onFail='MARK_RAN': 
+          schema/changelog-master.xml : Not precondition failed
+
+2026-01-10 12:00:36  INFO: Table tc_revoked_tokens created
+2026-01-10 12:00:36  INFO: ChangeSet changelog-6.11.0::changelog-6.11.0::author ran successfully in 2ms
+2026-01-10 12:00:36  INFO: UPDATE SUMMARY
+2026-01-10 12:00:36  INFO: Run:                         31
+2026-01-10 12:00:36  INFO: Previously run:               0
+2026-01-10 12:00:36  INFO: Filtered out:                 0
+2026-01-10 12:00:36  INFO: -------------------------------
+2026-01-10 12:00:36  INFO: Total change sets:           31
+2026-01-10 12:00:36  INFO: Update summary generated
+2026-01-10 12:00:36  INFO: Update command completed successfully.
+2026-01-10 12:00:36  INFO: Successfully released change log lock
+2026-01-10 12:00:36  INFO: Command execution complete
+2026-01-10 12:00:38  INFO: jetty-12.1.5; built: 2025-12-03T22:18:24.732Z; git: 4905d09d7b6801e792d7b73946cf7b66e4be25d6; jvm 21.0.9+10-LTS
+2026-01-10 12:00:38  INFO: Session workerName=node0
+2026-01-10 12:00:38  INFO: Started oeje10s.ServletContextHandler@52eca410{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@63d0e8d{STARTED}}
+2026-01-10 12:00:38  INFO: Started oeje10s.ServletContextHandler@52eca410{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@63d0e8d{STARTED}}
+2026-01-10 12:00:38  INFO: Started oejs.ServerConnector@746da54f{HTTP/1.1, (http/1.1)}{0.0.0.0:8082}
+2026-01-10 12:00:38  INFO: Started oejs.Server@2f2d8770{STARTING}[12.1.5,sto=0] @873ms
+2026-01-10 15:54:01  INFO: Stopping server...
+2026-01-10 15:55:42  INFO: Operating system name: Linux version: 5.14.0-570.55.1.el9_6.x86_64 architecture: amd64
+2026-01-10 15:55:42  INFO: Java runtime name: OpenJDK 64-Bit Server VM vendor: Eclipse Adoptium version: 21.0.9+10-LTS
+2026-01-10 15:55:42  INFO: Memory limit heap: 7816mb non-heap: 0mb
+2026-01-10 15:55:42  INFO: Character encoding: UTF-8
+2026-01-10 15:55:42  INFO: Version: 6.11.1
+2026-01-10 15:55:42  INFO: Starting server...
+2026-01-10 15:55:42  INFO: HikariPool-1 - Starting...
+2026-01-10 15:55:42  INFO: HikariPool-1 - Added connection conn0: url=jdbc:h2:./data/database user=SA
+2026-01-10 15:55:42  INFO: HikariPool-1 - Start completed.
+2026-01-10 15:55:42  INFO: Set default schema name to PUBLIC
+2026-01-10 15:55:43  INFO: Successfully acquired change log lock
+2026-01-10 15:55:43  INFO: Clearing database change log checksums for database h2
+2026-01-10 15:55:43  INFO: Successfully released change log lock
+2026-01-10 15:55:43  INFO: Command execution complete
+2026-01-10 15:55:43  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-10 15:55:44  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-10 15:55:44  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-10 15:55:44  INFO: UPDATE SUMMARY
+2026-01-10 15:55:44  INFO: Run:                          0
+2026-01-10 15:55:44  INFO: Previously run:              31
+2026-01-10 15:55:44  INFO: Filtered out:                 0
+2026-01-10 15:55:44  INFO: -------------------------------
+2026-01-10 15:55:44  INFO: Total change sets:           31
+2026-01-10 15:55:44  INFO: Update summary generated
+2026-01-10 15:55:44  INFO: Command execution complete
+2026-01-10 15:55:46  INFO: jetty-12.1.5; built: 2025-12-03T22:18:24.732Z; git: 4905d09d7b6801e792d7b73946cf7b66e4be25d6; jvm 21.0.9+10-LTS
+2026-01-10 15:55:46  INFO: Session workerName=node0
+2026-01-10 15:55:46  INFO: Started oeje10s.ServletContextHandler@c5a2d5{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@185339ed{STARTED}}
+2026-01-10 15:55:46  INFO: Started oeje10s.ServletContextHandler@c5a2d5{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@185339ed{STARTED}}
+2026-01-10 15:55:46  INFO: Started oejs.ServerConnector@1238a074{HTTP/1.1, (http/1.1)}{0.0.0.0:8082}
+2026-01-10 15:55:46  INFO: Started oejs.Server@35b58254{STARTING}[12.1.5,sto=0] @884ms
+2026-01-10 15:57:59  INFO: Stopping server...
+2026-01-10 15:59:33  INFO: Operating system name: Linux version: 5.14.0-570.55.1.el9_6.x86_64 architecture: amd64
+2026-01-10 15:59:33  INFO: Java runtime name: OpenJDK 64-Bit Server VM vendor: Eclipse Adoptium version: 21.0.9+10-LTS
+2026-01-10 15:59:33  INFO: Memory limit heap: 7816mb non-heap: 0mb
+2026-01-10 15:59:33  INFO: Character encoding: UTF-8
+2026-01-10 15:59:33  INFO: Version: 6.11.1
+2026-01-10 15:59:33  INFO: Starting server...
+2026-01-10 15:59:34  INFO: HikariPool-1 - Starting...
+2026-01-10 15:59:34  INFO: HikariPool-1 - Added connection conn0: url=jdbc:h2:./data/database user=SA
+2026-01-10 15:59:34  INFO: HikariPool-1 - Start completed.
+2026-01-10 15:59:34  INFO: Set default schema name to PUBLIC
+2026-01-10 15:59:35  INFO: Successfully acquired change log lock
+2026-01-10 15:59:35  INFO: Clearing database change log checksums for database h2
+2026-01-10 15:59:35  INFO: Successfully released change log lock
+2026-01-10 15:59:35  INFO: Command execution complete
+2026-01-10 15:59:35  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-10 15:59:36  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-10 15:59:36  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-10 15:59:36  INFO: UPDATE SUMMARY
+2026-01-10 15:59:36  INFO: Run:                          0
+2026-01-10 15:59:36  INFO: Previously run:              31
+2026-01-10 15:59:36  INFO: Filtered out:                 0
+2026-01-10 15:59:36  INFO: -------------------------------
+2026-01-10 15:59:36  INFO: Total change sets:           31
+2026-01-10 15:59:36  INFO: Update summary generated
+2026-01-10 15:59:36  INFO: Command execution complete
+2026-01-10 15:59:37  INFO: jetty-12.1.5; built: 2025-12-03T22:18:24.732Z; git: 4905d09d7b6801e792d7b73946cf7b66e4be25d6; jvm 21.0.9+10-LTS
+2026-01-10 15:59:37  INFO: Session workerName=node0
+2026-01-10 15:59:37  INFO: Started oeje10s.ServletContextHandler@12548f9a{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@156ff70f{STARTED}}
+2026-01-10 15:59:38  INFO: Started oeje10s.ServletContextHandler@12548f9a{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@156ff70f{STARTED}}
+2026-01-10 15:59:38  INFO: Started oejs.ServerConnector@259c6ab8{HTTP/1.1, (http/1.1)}{0.0.0.0:8082}
+2026-01-10 15:59:38  INFO: Started oejs.Server@640a6d4b{STARTING}[12.1.5,sto=0] @872ms
+2026-01-11 02:02:20  INFO: Operating system name: Linux version: 5.14.0-570.55.1.el9_6.x86_64 architecture: amd64
+2026-01-11 02:02:21  INFO: Java runtime name: OpenJDK 64-Bit Server VM vendor: Eclipse Adoptium version: 21.0.9+10-LTS
+2026-01-11 02:02:21  INFO: Memory limit heap: 7816mb non-heap: 0mb
+2026-01-11 02:02:21  INFO: Character encoding: UTF-8
+2026-01-11 02:02:21  INFO: Version: 6.11.1
+2026-01-11 02:02:21  INFO: Starting server...
+2026-01-11 02:02:21  INFO: HikariPool-1 - Starting...
+2026-01-11 02:02:21  INFO: HikariPool-1 - Added connection conn0: url=jdbc:h2:./data/database user=SA
+2026-01-11 02:02:21  INFO: HikariPool-1 - Start completed.
+2026-01-11 02:02:22  INFO: Set default schema name to PUBLIC
+2026-01-11 02:02:22  INFO: Successfully acquired change log lock
+2026-01-11 02:02:22  INFO: Clearing database change log checksums for database h2
+2026-01-11 02:02:22  INFO: Successfully released change log lock
+2026-01-11 02:02:22  INFO: Command execution complete
+2026-01-11 02:02:22  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 02:02:23  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 02:02:23  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 02:02:23  INFO: UPDATE SUMMARY
+2026-01-11 02:02:23  INFO: Run:                          0
+2026-01-11 02:02:23  INFO: Previously run:              31
+2026-01-11 02:02:23  INFO: Filtered out:                 0
+2026-01-11 02:02:23  INFO: -------------------------------
+2026-01-11 02:02:23  INFO: Total change sets:           31
+2026-01-11 02:02:23  INFO: Update summary generated
+2026-01-11 02:02:23  INFO: Command execution complete
+2026-01-11 02:02:25  INFO: jetty-12.1.5; built: 2025-12-03T22:18:24.732Z; git: 4905d09d7b6801e792d7b73946cf7b66e4be25d6; jvm 21.0.9+10-LTS
+2026-01-11 02:02:25  INFO: Session workerName=node0
+2026-01-11 02:02:25  INFO: Started oeje10s.ServletContextHandler@2e4d4d22{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@4470106b{STARTED}}
+2026-01-11 02:02:26  INFO: Started oeje10s.ServletContextHandler@2e4d4d22{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@4470106b{STARTED}}
+2026-01-11 02:02:26  INFO: Started oejs.ServerConnector@73baf7f0{HTTP/1.1, (http/1.1)}{0.0.0.0:8082}
+2026-01-11 02:02:26  INFO: Started oejs.Server@446dacf9{STARTING}[12.1.5,sto=0] @889ms
+2026-01-11 02:17:19  INFO: Stopping server...
+2026-01-11 02:18:59  INFO: Operating system name: Linux version: 5.14.0-570.55.1.el9_6.x86_64 architecture: amd64
+2026-01-11 02:18:59  INFO: Java runtime name: OpenJDK 64-Bit Server VM vendor: Eclipse Adoptium version: 21.0.9+10-LTS
+2026-01-11 02:18:59  INFO: Memory limit heap: 7816mb non-heap: 0mb
+2026-01-11 02:18:59  INFO: Character encoding: UTF-8
+2026-01-11 02:18:59  INFO: Version: 6.11.1
+2026-01-11 02:18:59  INFO: Starting server...
+2026-01-11 02:18:59  INFO: HikariPool-1 - Starting...
+2026-01-11 02:19:00  INFO: HikariPool-1 - Added connection conn0: url=jdbc:h2:./data/database user=SA
+2026-01-11 02:19:00  INFO: HikariPool-1 - Start completed.
+2026-01-11 02:19:00  INFO: Set default schema name to PUBLIC
+2026-01-11 02:19:00  INFO: Successfully acquired change log lock
+2026-01-11 02:19:00  INFO: Clearing database change log checksums for database h2
+2026-01-11 02:19:00  INFO: Successfully released change log lock
+2026-01-11 02:19:00  INFO: Command execution complete
+2026-01-11 02:19:01  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 02:19:01  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 02:19:01  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 02:19:01  INFO: UPDATE SUMMARY
+2026-01-11 02:19:01  INFO: Run:                          0
+2026-01-11 02:19:01  INFO: Previously run:              31
+2026-01-11 02:19:01  INFO: Filtered out:                 0
+2026-01-11 02:19:01  INFO: -------------------------------
+2026-01-11 02:19:01  INFO: Total change sets:           31
+2026-01-11 02:19:01  INFO: Update summary generated
+2026-01-11 02:19:01  INFO: Command execution complete
+2026-01-11 02:19:03  INFO: jetty-12.1.5; built: 2025-12-03T22:18:24.732Z; git: 4905d09d7b6801e792d7b73946cf7b66e4be25d6; jvm 21.0.9+10-LTS
+2026-01-11 02:19:03  INFO: Session workerName=node0
+2026-01-11 02:19:03  INFO: Started oeje10s.ServletContextHandler@2e4d4d22{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@4470106b{STARTED}}
+2026-01-11 02:19:04  INFO: Started oeje10s.ServletContextHandler@2e4d4d22{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@4470106b{STARTED}}
+2026-01-11 02:19:04  INFO: Started oejs.ServerConnector@73baf7f0{HTTP/1.1, (http/1.1)}{0.0.0.0:8082}
+2026-01-11 02:19:04  INFO: Started oejs.Server@446dacf9{STARTING}[12.1.5,sto=0] @854ms
+2026-01-11 03:05:53  INFO: Stopping server...
+2026-01-11 03:07:27  INFO: Operating system name: Linux version: 5.14.0-570.55.1.el9_6.x86_64 architecture: amd64
+2026-01-11 03:07:27  INFO: Java runtime name: OpenJDK 64-Bit Server VM vendor: Eclipse Adoptium version: 21.0.9+10-LTS
+2026-01-11 03:07:27  INFO: Memory limit heap: 7816mb non-heap: 0mb
+2026-01-11 03:07:27  INFO: Character encoding: UTF-8
+2026-01-11 03:07:27  INFO: Version: 6.11.1
+2026-01-11 03:07:27  INFO: Starting server...
+2026-01-11 03:07:27  INFO: HikariPool-1 - Starting...
+2026-01-11 03:07:28  INFO: HikariPool-1 - Added connection conn0: url=jdbc:h2:./data/database user=SA
+2026-01-11 03:07:28  INFO: HikariPool-1 - Start completed.
+2026-01-11 03:07:28  INFO: Set default schema name to PUBLIC
+2026-01-11 03:07:28  INFO: Successfully acquired change log lock
+2026-01-11 03:07:28  INFO: Clearing database change log checksums for database h2
+2026-01-11 03:07:28  INFO: Successfully released change log lock
+2026-01-11 03:07:28  INFO: Command execution complete
+2026-01-11 03:07:29  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 03:07:29  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 03:07:29  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 03:07:29  INFO: UPDATE SUMMARY
+2026-01-11 03:07:29  INFO: Run:                          0
+2026-01-11 03:07:29  INFO: Previously run:              31
+2026-01-11 03:07:29  INFO: Filtered out:                 0
+2026-01-11 03:07:29  INFO: -------------------------------
+2026-01-11 03:07:29  INFO: Total change sets:           31
+2026-01-11 03:07:29  INFO: Update summary generated
+2026-01-11 03:07:29  INFO: Command execution complete
+2026-01-11 03:07:31  INFO: jetty-12.1.5; built: 2025-12-03T22:18:24.732Z; git: 4905d09d7b6801e792d7b73946cf7b66e4be25d6; jvm 21.0.9+10-LTS
+2026-01-11 03:07:31  INFO: Session workerName=node0
+2026-01-11 03:07:31  INFO: Started oeje10s.ServletContextHandler@2e4d4d22{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@4470106b{STARTED}}
+2026-01-11 03:07:32  INFO: Started oeje10s.ServletContextHandler@2e4d4d22{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@4470106b{STARTED}}
+2026-01-11 03:07:32  INFO: Started oejs.ServerConnector@73baf7f0{HTTP/1.1, (http/1.1)}{0.0.0.0:8082}
+2026-01-11 03:07:32  INFO: Started oejs.Server@446dacf9{STARTING}[12.1.5,sto=0] @883ms
+2026-01-11 03:26:01  INFO: Stopping server...
+2026-01-11 03:27:33  INFO: Operating system name: Linux version: 5.14.0-570.55.1.el9_6.x86_64 architecture: amd64
+2026-01-11 03:27:33  INFO: Java runtime name: OpenJDK 64-Bit Server VM vendor: Eclipse Adoptium version: 21.0.9+10-LTS
+2026-01-11 03:27:33  INFO: Memory limit heap: 7816mb non-heap: 0mb
+2026-01-11 03:27:33  INFO: Character encoding: UTF-8
+2026-01-11 03:27:33  INFO: Version: 6.11.1
+2026-01-11 03:27:33  INFO: Starting server...
+2026-01-11 03:27:34  INFO: HikariPool-1 - Starting...
+2026-01-11 03:27:34  INFO: HikariPool-1 - Added connection conn0: url=jdbc:h2:./data/database user=SA
+2026-01-11 03:27:34  INFO: HikariPool-1 - Start completed.
+2026-01-11 03:27:34  INFO: Set default schema name to PUBLIC
+2026-01-11 03:27:35  INFO: Successfully acquired change log lock
+2026-01-11 03:27:35  INFO: Clearing database change log checksums for database h2
+2026-01-11 03:27:35  INFO: Successfully released change log lock
+2026-01-11 03:27:35  INFO: Command execution complete
+2026-01-11 03:27:35  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 03:27:36  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 03:27:36  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 03:27:36  INFO: UPDATE SUMMARY
+2026-01-11 03:27:36  INFO: Run:                          0
+2026-01-11 03:27:36  INFO: Previously run:              31
+2026-01-11 03:27:36  INFO: Filtered out:                 0
+2026-01-11 03:27:36  INFO: -------------------------------
+2026-01-11 03:27:36  INFO: Total change sets:           31
+2026-01-11 03:27:36  INFO: Update summary generated
+2026-01-11 03:27:36  INFO: Command execution complete
+2026-01-11 03:27:38  INFO: jetty-12.1.5; built: 2025-12-03T22:18:24.732Z; git: 4905d09d7b6801e792d7b73946cf7b66e4be25d6; jvm 21.0.9+10-LTS
+2026-01-11 03:27:38  INFO: Session workerName=node0
+2026-01-11 03:27:38  INFO: Started oeje10s.ServletContextHandler@2e4d4d22{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@4470106b{STARTED}}
+2026-01-11 03:27:38  INFO: Started oeje10s.ServletContextHandler@2e4d4d22{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@4470106b{STARTED}}
+2026-01-11 03:27:38  INFO: Started oejs.ServerConnector@73baf7f0{HTTP/1.1, (http/1.1)}{0.0.0.0:8082}
+2026-01-11 03:27:38  INFO: Started oejs.Server@446dacf9{STARTING}[12.1.5,sto=0] @911ms
+2026-01-11 03:31:09  INFO: Stopping server...
+2026-01-11 03:33:06  INFO: Operating system name: Linux version: 5.14.0-570.55.1.el9_6.x86_64 architecture: amd64
+2026-01-11 03:33:06  INFO: Java runtime name: OpenJDK 64-Bit Server VM vendor: Eclipse Adoptium version: 21.0.9+10-LTS
+2026-01-11 03:33:06  INFO: Memory limit heap: 7816mb non-heap: 0mb
+2026-01-11 03:33:06  INFO: Character encoding: UTF-8
+2026-01-11 03:33:06  INFO: Version: 6.11.1
+2026-01-11 03:33:06  INFO: Starting server...
+2026-01-11 03:33:07  INFO: HikariPool-1 - Starting...
+2026-01-11 03:33:07  INFO: HikariPool-1 - Added connection conn0: url=jdbc:h2:./data/database user=SA
+2026-01-11 03:33:07  INFO: HikariPool-1 - Start completed.
+2026-01-11 03:33:07  INFO: Set default schema name to PUBLIC
+2026-01-11 03:33:08  INFO: Successfully acquired change log lock
+2026-01-11 03:33:08  INFO: Clearing database change log checksums for database h2
+2026-01-11 03:33:08  INFO: Successfully released change log lock
+2026-01-11 03:33:08  INFO: Command execution complete
+2026-01-11 03:33:08  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 03:33:09  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 03:33:09  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 03:33:09  INFO: UPDATE SUMMARY
+2026-01-11 03:33:09  INFO: Run:                          0
+2026-01-11 03:33:09  INFO: Previously run:              31
+2026-01-11 03:33:09  INFO: Filtered out:                 0
+2026-01-11 03:33:09  INFO: -------------------------------
+2026-01-11 03:33:09  INFO: Total change sets:           31
+2026-01-11 03:33:09  INFO: Update summary generated
+2026-01-11 03:33:09  INFO: Command execution complete
+2026-01-11 03:33:10  INFO: jetty-12.1.5; built: 2025-12-03T22:18:24.732Z; git: 4905d09d7b6801e792d7b73946cf7b66e4be25d6; jvm 21.0.9+10-LTS
+2026-01-11 03:33:11  INFO: Session workerName=node0
+2026-01-11 03:33:11  INFO: Started oeje10s.ServletContextHandler@2e4d4d22{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@4470106b{STARTED}}
+2026-01-11 03:33:11  INFO: Started oeje10s.ServletContextHandler@2e4d4d22{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@4470106b{STARTED}}
+2026-01-11 03:33:11  INFO: Started oejs.ServerConnector@73baf7f0{HTTP/1.1, (http/1.1)}{0.0.0.0:8082}
+2026-01-11 03:33:11  INFO: Started oejs.Server@446dacf9{STARTING}[12.1.5,sto=0] @886ms
+2026-01-11 03:53:42  INFO: [Ta27611b8] connected
+2026-01-11 03:53:42  INFO: [Ta27611b8: osmand < 127.0.0.1] GET /?id=80549459&lat=-33.45&lon=-70.66 HTTP/1.1\r\nHost: 127.0.0.1:5055\r\nUser-Agent: Wget\r\nAccept: */*\r\nConnection: close\r\n\r\n
+2026-01-11 03:53:42  INFO: [Ta27611b8: osmand > 127.0.0.1] HTTP/1.1 200 OK\r\ncontent-length: 0\r\n\r\n
+2026-01-11 03:53:42  INFO: Event id: 80549459, time: 2026-01-11 03:53:42, type: deviceOnline, notifications: 0
+2026-01-11 03:53:42  INFO: [Ta27611b8] disconnected
+2026-01-11 03:53:45  INFO: [Ta27611b8] id: 80549459, time: 2026-01-11 03:53:42, lat: -33.45000, lon: -70.66000, course: 0.0
+2026-01-11 03:53:51  INFO: [T2c80f6b1] connected
+2026-01-11 03:53:51  INFO: [T2c80f6b1: osmand < 127.0.0.1] GET /?id=80549459&lat=-33.45&lon=-70.66 HTTP/1.1\r\nHost: 127.0.0.1:5055\r\nUser-Agent: Wget\r\nAccept: */*\r\nConnection: close\r\n\r\n
+2026-01-11 03:53:51  INFO: [T2c80f6b1: osmand > 127.0.0.1] HTTP/1.1 200 OK\r\ncontent-length: 0\r\n\r\n
+2026-01-11 03:53:51  INFO: [T2c80f6b1] disconnected
+2026-01-11 03:53:54  INFO: [T2c80f6b1] id: 80549459, time: 2026-01-11 03:53:51, lat: -33.45000, lon: -70.66000, course: 0.0
+2026-01-11 03:53:54  INFO: [T395dd95b] connected
+2026-01-11 03:53:54  INFO: [T395dd95b: osmand < 172.29.0.1] GET / HTTP/1.1\r\nHost: localhost:5055\r\nConnection: keep-alive\r\nsec-ch-ua: "Microsoft Edge";v="143", "Chromium";v="143", "Not A(Brand";v="24"\r\nsec-ch-ua-mobile: ?0\r\nsec-ch-ua-platform: "Windows"\r\nUpgrade-Insecure-Requests: 1\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\nSec-Fetch-Site: none\r\nSec-Fetch-Mode: navigate\r\nSec-Fetch-User: ?1\r\nSec-Fetch-Dest: document\r\nAccept-Encoding: gzip, deflate, br, zstd\r\nAccept-Language: es-419,es;q=0.9,es-ES;q=0.8,en;q=0.7,en-GB;q=0.6,en-US;q=0.5,es-MX;q=0.4\r\nCookie: JSESSIONID=node01knxchko57sa9t1yniyadli412.node0\r\n\r\n
+2026-01-11 03:53:54  INFO: [T395dd95b: osmand > 172.29.0.1] HTTP/1.1 400 Bad Request\r\ncontent-length: 0\r\n\r\n
+2026-01-11 03:53:54  INFO: [Tb20bb4c9] connected
+2026-01-11 03:53:55  INFO: [T946755de] connected
+2026-01-11 03:55:28  INFO: Stopping server...
+2026-01-11 04:07:51  INFO: Operating system name: Linux version: 5.14.0-570.55.1.el9_6.x86_64 architecture: amd64
+2026-01-11 04:07:51  INFO: Java runtime name: OpenJDK 64-Bit Server VM vendor: Eclipse Adoptium version: 21.0.9+10-LTS
+2026-01-11 04:07:51  INFO: Memory limit heap: 7816mb non-heap: 0mb
+2026-01-11 04:07:51  INFO: Character encoding: UTF-8
+2026-01-11 04:07:51  INFO: Version: 6.11.1
+2026-01-11 04:07:51  INFO: Starting server...
+2026-01-11 04:07:51  INFO: HikariPool-1 - Starting...
+2026-01-11 04:07:52  INFO: HikariPool-1 - Added connection conn0: url=jdbc:h2:./data/database user=SA
+2026-01-11 04:07:52  INFO: HikariPool-1 - Start completed.
+2026-01-11 04:07:52  INFO: Set default schema name to PUBLIC
+2026-01-11 04:07:53  INFO: Successfully acquired change log lock
+2026-01-11 04:07:53  INFO: Clearing database change log checksums for database h2
+2026-01-11 04:07:53  INFO: Successfully released change log lock
+2026-01-11 04:07:53  INFO: Command execution complete
+2026-01-11 04:07:53  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 04:07:54  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 04:07:54  INFO: Reading from PUBLIC.DATABASECHANGELOG
+2026-01-11 04:07:54  INFO: UPDATE SUMMARY
+2026-01-11 04:07:54  INFO: Run:                          0
+2026-01-11 04:07:54  INFO: Previously run:              31
+2026-01-11 04:07:54  INFO: Filtered out:                 0
+2026-01-11 04:07:54  INFO: -------------------------------
+2026-01-11 04:07:54  INFO: Total change sets:           31
+2026-01-11 04:07:54  INFO: Update summary generated
+2026-01-11 04:07:54  INFO: Command execution complete
+2026-01-11 04:07:55  INFO: jetty-12.1.5; built: 2025-12-03T22:18:24.732Z; git: 4905d09d7b6801e792d7b73946cf7b66e4be25d6; jvm 21.0.9+10-LTS
+2026-01-11 04:07:55  INFO: Session workerName=node0
+2026-01-11 04:07:55  INFO: Started oeje10s.ServletContextHandler@2c7375da{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@68c4db77{STARTED}}
+2026-01-11 04:07:56  INFO: Started oeje10s.ServletContextHandler@2c7375da{ROOT,/,b=file:///opt/traccar/web/,a=AVAILABLE,h=oeje10s.SessionHandler@68c4db77{STARTED}}
+2026-01-11 04:07:56  INFO: Started oejs.ServerConnector@2e1e7bc6{HTTP/1.1, (http/1.1)}{0.0.0.0:8082}
+2026-01-11 04:07:56  INFO: Started oejs.Server@7bd1098{STARTING}[12.1.5,sto=0] @870ms
+2026-01-11 04:08:46  INFO: [T94575cf0] connected
+2026-01-11 04:08:46  INFO: [T94575cf0: osmand < 127.0.0.1] GET /?id=80549459&lat=-33.45&lon=-70.66 HTTP/1.1\r\nHost: 127.0.0.1:5055\r\nUser-Agent: Wget\r\nAccept: */*\r\nConnection: close\r\n\r\n
+2026-01-11 04:08:46  INFO: [T94575cf0: osmand > 127.0.0.1] HTTP/1.1 200 OK\r\ncontent-length: 0\r\n\r\n
+2026-01-11 04:08:46  INFO: Event id: 80549459, time: 2026-01-11 04:08:46, type: deviceOnline, notifications: 0
+2026-01-11 04:08:46  INFO: [T94575cf0] disconnected
+2026-01-11 04:08:49  INFO: [T94575cf0] id: 80549459, time: 2026-01-11 04:08:46, lat: -33.45000, lon: -70.66000, course: 0.0
+2026-01-11 04:18:46  INFO: Event id: 80549459, time: 2026-01-11 04:18:46, type: deviceUnknown, notifications: 0

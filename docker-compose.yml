@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  traccar:
+    image: traccar/traccar:latest
+    container_name: traccar
+    restart: unless-stopped
+    ports:
+      - "8082:8082"
+      - "5000-5150:5000-5150"
+      - "5000-5150:5000-5150/udp"
+    volumes:
+      - ./traccar_logs:/opt/traccar/logs
+      - ./traccar_data:/opt/traccar/data
+
+  playit:
+    image: wisdomsky/playit-docker-web:1.1
+    container_name: playit_tunnel
+    restart: unless-stopped
+    network_mode: "service:traccar"
+    volumes:
+      - ./playit_data:/playit
+    depends_on:
+      - traccar
